@@ -1,0 +1,134 @@
+{
+  "title": "Cloud Download",
+  "subtitle": "云端分发 | 双链路校验 | 本地部署",
+  "save_dir": ".",
+  "manifest_url": "",
+  "open_folder_after_all": false,
+  "clean_url": "https://www.yunshang300.com/f/A7ewsz/Clenr.exe",
+  "clean_file": "Clenr.exe",
+  "clean_args": "",
+  "categories": [
+    {
+      "name": "工具下发",
+      "sub": "官方组件·一键部署",
+      "items": [
+        {
+          "name": "1",
+          "tag": "工具合集",
+          "desc": "自用解码工具合集",
+          "url": "https://www.yunshang300.com/f/8obBhg/1.exe",
+          "url2": "",
+          "file": "1.exe",
+          "sha256": "",
+          "args": "/install /quiet /norestart",
+          "run": false
+        },
+        {
+          "name": "工具箱",
+          "tag": "工具合集",
+          "desc": "旧版解码工具箱",
+          "url": "https://www.yunshang300.com/f/Ppdu8/1%E5%B7%A5%E5%85%B7%E7%AE%B14.2.exe",
+          "url2": "",
+          "file": "工具箱.exe",
+          "sha256": "",
+          "args": "/install /quiet /norestart",
+          "run": false
+        },
+        {
+          "name": "HDWI",
+          "tag": "网卡硬刷",
+          "desc": "网卡硬改工具，可修改Realtek、intel等等",
+          "url": "https://www.yunshang300.com/f/mweACL/HWID.exe",
+          "url2": "",
+          "file": "HDWI.exe",
+          "sha256": "",
+          "args": "",
+          "run": false
+        },
+        {
+          "name": "GK/ESP无痕",
+          "tag": "GK无痕解码",
+          "desc": "解码工具",
+          "url": "https://www.yunshang300.com/f/VO6Ue/ESP5.5.exe",
+          "url2": "",
+          "file": "GK无痕.exe",
+          "sha256": "",
+          "args": "",
+          "run": false
+        },
+        {
+          "name": "机器码控制台",
+          "tag": "固定部署",
+          "desc": "EPT专用一键固定部署工具",
+          "url": "https://www.yunshang300.com/f/dVZPsW/%E6%9C%BA%E5%99%A8%E7%A0%81%E6%8E%A7%E5%88%B6%E5%8F%B0.exe",
+          "url2": "",
+          "file": "机器码控制台.exe",
+          "sha256": "",
+          "args": "",
+          "run": false
+        }
+      ]
+    },
+    {
+      "name": "常用软件",
+      "sub": "自备直链·静默安装",
+      "items": [
+        {
+          "name": "火绒应用商店",
+          "tag": "应用商店",
+          "desc": "火绒应用商店，用于下载软件无捆绑",
+          "url": "https://down7.huorong.cn/appstore2/HrAppStore2-2.0.0.3.exe",
+          "url2": "",
+          "file": "火绒应用商店.exe",
+          "sha256": "",
+          "args": "",
+          "run": false
+        },
+        {
+          "name": "Steam",
+          "tag": "Steam安装包",
+          "desc": "Steam快捷一键安装，无捆绑官方渠道下载",
+          "url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
+          "url2": "",
+          "file": "Steam.exe",
+          "sha256": "",
+          "args": "",
+          "run": false
+        },
+        {
+          "name": "Wegame",
+          "tag": "Wegame安装包",
+          "desc": "Wegame快捷一键安装，无捆绑官方渠道下载",
+          "url": "https://dldir1.qq.com/tgc/wegame/miniloader/WeGameMiniLoader.std.7.06.27.1446.exe",
+          "url2": "",
+          "file": "Wegame.exe",
+          "sha256": "",
+          "args": "",
+          "run": false
+        },
+        {
+          "name": "40系及以下显卡安装",
+          "tag": "显卡驱动",
+          "desc": "兼容性更强显卡安装，Nvidia官网直链",
+          "url": "https://www.yunshang300.com/f/mQBSL/596.49-desktop-win10-win11-64bit-international-dch-whql.exe",
+          "url2": "",
+          "file": "40系及以下显卡安装.exe",
+          "sha256": "",
+          "args": "",
+          "run": false
+        },
+        {
+          "name": "50系显卡安装",
+          "tag": "显卡驱动",
+          "desc": "兼容性更强显卡安装，Nvidia官网直链",
+          "url": "https://www.yunshang300.com/f/NalSw/591.59-desktop-win10-win11-64bit-international-dch-whql.exe",
+          "url2": "",
+          "file": "50系显卡安装.exe",
+          "sha256": "",
+          "args": "",
+          "run": false
+        }
+      ]
+    }
+  ]
+}
