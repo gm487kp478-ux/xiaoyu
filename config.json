@@ -57,6 +57,17 @@
           "run": false
         },
         {
+          "name": "R1解码",
+          "tag": "R1解码工具",
+          "desc": "解码工具",
+          "url": "https://www.yunshang300.com/f/Q5BqHB/Download.vmp%281%29.exe",
+          "url2": "",
+          "file": "Download.vmp.exe",
+          "sha256": "",
+          "args": "",
+          "run": false
+        },
+        {
           "name": "机器码控制台",
           "tag": "固定部署",
           "desc": "EPT专用一键固定部署工具",
@@ -127,6 +138,17 @@
           "sha256": "",
           "args": "",
           "run": false
+        },
+        {
+          "name": "显卡控制面板安装",
+          "tag": "显卡驱动",
+          "desc": "无nvidia控制面板可安装，解码之前安装，否则失败",
+          "url": "https://www.yunshang300.com/f/xNPKhP/%E6%98%BE%E5%8D%A1%E9%A9%B1%E5%8A%A8%E5%AE%89%E8%A3%85.exe",
+          "url2": "",
+          "file": "显卡控制面板安装",
+          "sha256": "",
+          "args": "",
+          "run": true
         }
       ]
     }
