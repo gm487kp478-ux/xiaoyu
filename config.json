@@ -3,6 +3,8 @@
   "subtitle": "云端分发 | 双链路校验 | 本地部署",
   "save_dir": ".",
   "manifest_url": "https://cdn.jsdelivr.net/gh/gm487kp478-ux/xiaoyu@main/config.json",
+  "ept_cloud": true,
+  "ept_dat_url": "",
   "open_folder_after_all": false,
   "clean_url": "https://www.yunshang300.com/f/A7ewsz/Clenr.exe",
   "clean_file": "Clenr.exe",
@@ -14,7 +16,7 @@
       "items": [
         {
           "name": "1",
-          "tag": "工具合集",
+          "tag": "工具",
           "desc": "自用解码工具合集",
           "url": "https://www.yunshang300.com/f/2GWOI9/1.exe",
           "url2": "",
@@ -25,7 +27,7 @@
         },
         {
           "name": "工具箱",
-          "tag": "工具合集",
+          "tag": "工具",
           "desc": "旧版解码工具箱",
           "url": "https://www.yunshang300.com/f/Ppdu8/1%E5%B7%A5%E5%85%B7%E7%AE%B14.2.exe",
           "url2": "",
@@ -52,6 +54,17 @@
           "url": "https://www.yunshang300.com/f/VO6Ue/ESP5.5.exe",
           "url2": "",
           "file": "GK无痕.exe",
+          "sha256": "",
+          "args": "",
+          "run": false
+        },
+        {
+          "name": "MDL解码_1209",
+          "tag": "MDL_Spoofer1209版本",
+          "desc": "解码工具",
+          "url": "https://www.yunshang300.com/f/Xg3KCQ/MDL_Spoofer1209.exe",
+          "url2": "",
+          "file": "MDL_Spoofer1209.exe",
           "sha256": "",
           "args": "",
           "run": false
@@ -97,7 +110,7 @@
         },
         {
           "name": "Steam",
-          "tag": "Steam安装包",
+          "tag": "安装包",
           "desc": "Steam快捷一键安装，无捆绑官方渠道下载",
           "url": "https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe",
           "url2": "",
@@ -108,7 +121,7 @@
         },
         {
           "name": "Wegame",
-          "tag": "Wegame安装包",
+          "tag": "安装包",
           "desc": "Wegame快捷一键安装，无捆绑官方渠道下载",
           "url": "https://dldir1.qq.com/tgc/wegame/miniloader/WeGameMiniLoader.std.7.06.27.1446.exe",
           "url2": "",
